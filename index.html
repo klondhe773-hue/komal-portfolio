@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Komal Sham Londhe | Data Science Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1a;
+    color: #e8eefc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    border-bottom: 1px solid #26334b;
+    position: sticky;
+    top: 0;
+    background: #080d1a;
+    z-index: 10;
+}
+
+.logo {
+    color: #67e8f9;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #67e8f9;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 12%;
+}
+
+.tag {
+    color: #67e8f9;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #67e8f9;
+}
+
+.hero p {
+    color: #aab6cc;
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 12px 24px;
+    background: #67e8f9;
+    color: #08111e;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    width: fit-content;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.section-title span {
+    color: #67e8f9;
+}
+
+.about, .skill, .project {
+    background: #111a2d;
+    border: 1px solid #26334b;
+    border-radius: 13px;
+    padding: 25px;
+}
+
+.about p, .skill p, .project p {
+    color: #aab6cc;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.skill h3, .project h3 {
+    color: #67e8f9;
+    margin-bottom: 10px;
+}
+
+.project a {
+    display: inline-block;
+    color: #67e8f9;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.contact p {
+    color: #aab6cc;
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #78869e;
+    border-top: 1px solid #202a40;
+}
+
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 60px 8%;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">KSL.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div class="tag">HELLO, WORLD! I'M</div>
+
+    <h1>Komal Sham Londhe<br>
+    <span>Aspiring Data Scientist</span></h1>
+
+    <p>
+        A B.Sc. Computer Science student passionate
+        about Data Science, Python and analytical
+        problem-solving. I am exploring how data
+        can transform information into meaningful insights.
+    </p>
+
+    <a href="#projects" class="btn">Explore My Work →</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">01. <span>About Me</span></h2>
+    <div class="about">
+        <p>
+            I am Komal Sham Londhe, a B.Sc. Computer
+            Science student with a growing interest in
+            Data Science and technology. I enjoy learning
+            programming, exploring data and developing
+            analytical thinking. My goal is to become a
+            Data Scientist and build solutions using data.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">02. <span>Technical Skills</span></h2>
+
+    <div class="skills">
+        <div class="skill">
+            <h3>Programming</h3>
+            <p>Python, C, C++</p>
+        </div>
+
+        <div class="skill">
+            <h3>Data Analysis</h3>
+            <p>Data Cleaning, Data Visualization</p>
+        </div>
+
+        <div class="skill">
+            <h3>Database</h3>
+            <p>SQL, MySQL</p>
+        </div>
+
+        <div class="skill">
+            <h3>Tools</h3>
+            <p>Git, GitHub, Jupyter Notebook</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">03. <span>My Projects</span></h2>
+
+    <div class="projects">
+        <div class="project">
+            <h3>My First Website</h3>
+            <p>A beginner website created while learning HTML and CSS.</p>
+            <a href="https://github.com/klondhe773-hue/NEXORA-Data-Science">
+                View GitHub →
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>Data Science Project</h3>
+            <p>More projects and practical data analysis work coming soon.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">04. <span>Let's Connect</span></h2>
+    <p>Email:klondhe773@gmail.com</p>
+    <p>GitHub: github.com/klondhe773-hue</p>
+    <p>LinkedIn:https://www.linkedin.com/in/komal-londhe-0 </p>
+</section>
+
+<footer>
+    © 2026 Komal Sham Londhe | Aspiring Data Scientist
+</footer>
+
+</body>
+</html>
